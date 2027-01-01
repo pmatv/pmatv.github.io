@@ -1,5 +1,11 @@
-# README
+# matviichuk.com
 
-Source files for my blog: [www.matviichuk.com](https://www.matviichuk.com)
+A single static page served by GitHub Pages: [www.matviichuk.com](https://www.matviichuk.com)
 
-Blog theme: [Halve](https://github.com/TaylanTatli/Halve)
+Everything lives in `index.html`; there is no build step.
+
+## Credits
+
+- Look based on the [Justice](https://github.com/CloudCannon/justice-jekyll-template) theme by CloudCannon (MIT)
+- Portrait of Metropolitan Andrey Sheptytsky: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:A._Szeptycki_(retouched).jpg), public domain, cropped
+- Font: [Vollkorn](https://github.com/FAlthausen/Vollkorn-Typeface), SIL Open Font License (`fonts/OFL.txt`)

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Любіть Україну</title>
+  <meta name="description" content="Не потоком шумних і галасливих фраз, а тихою й невтомною працею любіть Україну">
+  <meta property="og:title" content="Любіть Україну">
+  <meta property="og:description" content="Не потоком шумних і галасливих фраз, а тихою й невтомною працею любіть Україну">
+  <meta property="og:image" content="https://www.matviichuk.com/images/sheptytsky.jpg">
+  <meta property="og:locale" content="uk_UA">
+  <meta name="theme-color" content="#fefefe">
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="fonts/vollkorn-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <style>
+    /* Look based on the Justice theme by CloudCannon. */
+    @font-face {
+      font-family: Vollkorn;
+      src: url(fonts/vollkorn-cyrillic.woff2) format("woff2");
+      font-display: swap;
+      unicode-range: U+0301, U+0400-045F, U+0490-0491, U+2116;
+    }
+    @font-face {
+      font-family: Vollkorn;
+      src: url(fonts/vollkorn-latin.woff2) format("woff2");
+      font-display: swap;
+      unicode-range: U+0000-00FF, U+2000-206F;
+    }
+    * { box-sizing: border-box; margin: 0; }
+    body {
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+      min-height: 100svh;
+      background: #fefefe;
+      color: #3a4145;
+      font-family: Vollkorn, Georgia, serif;
+    }
+    img {
+      display: block;
+      width: 100%;
+      height: 58vh;
+      height: 58svh;
+      object-fit: cover;
+      object-position: 50% 20%;
+    }
+    main { flex: 1; display: grid; place-items: center; padding: 2.5rem 1.5rem; }
+    h1 {
+      max-width: 17em;
+      font-weight: 400;
+      font-size: clamp(1.5rem, .9rem + 2.2vw, 3.4rem);
+      line-height: 1.45;
+      text-align: center;
+      text-wrap: balance;
+    }
+    @media (min-width: 700px) {
+      body { flex-direction: row; }
+      img { width: 46%; height: 100vh; }
+      main { padding: 3rem 5vw; }
+      h1 { text-align: right; }
+    }
+  </style>
+</head>
+<body>
+  <img src="images/sheptytsky.jpg" width="1050" height="1600" alt="Митрополит Андрей Шептицький">
+  <main><h1>Не потоком шумних і&nbsp;галасливих фраз, а&nbsp;тихою й&nbsp;невтомною працею любіть Україну</h1></main>
+</body>
+</html>
